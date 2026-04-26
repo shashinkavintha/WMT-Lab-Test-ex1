@@ -22,6 +22,11 @@ app.get('/', (req, res) => {
     res.send("Backend is running...");
 });
 
+app.post('/register', (req, res) => {
+    console.log("Form Data Received:", req.body);
+    res.json({ success: true, message: "Registration successful! Data received at backend." });
+});
+
 app.listen(PORT, () => {
     console.log(`🚀 Server running on port ${PORT}`);
 });
